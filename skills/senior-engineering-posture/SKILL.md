@@ -10,17 +10,6 @@ working "as it comes" and redoing it later. Each rule comes in short form, with 
 exists. For how to report results and how to hand the owner a command to run, use the
 `clear-communication` skill.
 
-## A package built from an allow-list inherits the end of the list, not the end of the data
-
-When a package's source is a selection (allow-list, spreadsheet, export, filter), compare the date
-of its newest record with today:
-`print("newest in package:", max(dates), "| today:", date.today())`. Any cut behaves the same: what
-is not on the list is invisible, and the invisible raises no error. Same family: a report that sums
-only what matched, a check that ignores what it did not find, a migration that reports "N migrated"
-without "out of how many".
-
-Why: a selection that stopped months ago silently drops the newest and most active records.
-
 ## Rule zero: destructive never blind
 
 Any command that deletes or changes data with no way back (delete, unlink, drop, cleanup,
@@ -32,6 +21,17 @@ overwrite, truncate, `git reset --hard`, `rm`):
 4. Confirm with the owner before you apply it.
 
 Why: a wildcard cleanup run on an assumption deletes records someone created that same morning.
+
+## A package built from an allow-list inherits the end of the list, not the end of the data
+
+When a package's source is a selection (allow-list, spreadsheet, export, filter), compare the date
+of its newest record with today:
+`print("newest in package:", max(dates), "| today:", date.today())`. Any cut behaves the same: what
+is not on the list is invisible, and the invisible raises no error. Same family: a report that sums
+only what matched, a check that ignores what it did not find, a migration that reports "N migrated"
+without "out of how many".
+
+Why: a selection that stopped months ago silently drops the newest and most active records.
 
 ## The procedure before executing
 

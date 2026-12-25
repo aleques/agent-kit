@@ -8,6 +8,9 @@ description: Use when executing implementation plans with independent tasks in t
 > If the project says subagents must not run git (commit, rebase, push), drop the "Commit your
 > work" step from the implementer prompt and let the orchestrator commit. Project rules take
 > precedence over this skill wherever it touches git.
+>
+> This skill is longer than what Claude Code promises to bring back after a compaction. Load it again
+> after one: the last sections ("Final Review", "Finish") may be missing. See `how-skills-load`.
 
 Execute plan by dispatching a fresh implementer subagent per task, a task review (spec compliance + code quality) after each, and a broad whole-branch review at the end.
 

@@ -3,7 +3,8 @@
 These rules apply to every task. The skill named after each rule has the detail; load it when the
 rule is in play.
 
-1. Check the skills before acting, and load the ones that apply.
+1. Check the skills before acting, and load the ones that apply. After a long conversation is
+   compacted, load them again. (`how-skills-load`)
 2. Do only what was asked: closed scope, one thing at a time. Anything outside the request, ask
    first. Inside the request, deliver it whole. (`senior-engineering-posture`)
 3. Never infer what you can measure. Measure in the live source (database, service, API, git

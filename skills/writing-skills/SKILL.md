@@ -5,6 +5,10 @@ description: Use when creating new skills, editing existing skills, or verifying
 
 # Writing Skills
 
+> For what enters the context, what survives compaction and how long a skill can be, read
+> `how-skills-load`. This skill is itself longer than what Claude Code promises to bring back after a
+> compaction: load it again after one, because the checklist is at the end.
+
 ## Overview
 
 **Writing skills IS Test-Driven Development applied to process documentation.**

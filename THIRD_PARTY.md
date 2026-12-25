@@ -18,6 +18,8 @@ Changes made here:
 - `finishing-a-development-branch`, `subagent-driven-development` and `using-git-worktrees`: the
   `description` ends with a note that the project's own git rules take precedence, and the first
   two carry the same note at the top of the body.
+- `subagent-driven-development` and `writing-skills`: a note at the top says that the skill is long,
+  asks to load it again after a compaction and points to `how-skills-load`.
 - `using-git-worktrees` was taken from upstream later than the others, because the copy this kit
   started from had been replaced by a redirect.
 
