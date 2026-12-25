@@ -12,9 +12,10 @@ company data out of this repository.
   [`senior-engineering-posture`](skills/senior-engineering-posture/SKILL.md) (how to plan, measure
   and act before and during a task), [`clear-communication`](skills/clear-communication/SKILL.md)
   (how to report and how to hand over a command), [`test-coverage`](skills/test-coverage/SKILL.md)
-  (what to test, how to measure, how CI gates a deploy) and
+  (what to test, how to measure, how CI gates a deploy),
   [`shared-repo-hygiene`](skills/shared-repo-hygiene/SKILL.md) (what never goes into a shared
-  repository).
+  repository) and [`how-skills-load`](skills/how-skills-load/SKILL.md) (what a skill keeps in the
+  context, and what survives a long conversation).
 - Third-party skills, frozen copies: the fourteen Superpowers skills (planning, debugging, TDD,
   code review, writing skills), `writing-clearly-and-concisely`, and six specialists:
   [`angular-developer`](skills/angular-developer/SKILL.md),
